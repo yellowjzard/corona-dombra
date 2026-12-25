@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CORONA D'OMBRA — Strategico Dinastico &amp; Graphic Novel</title>
+  <meta name="description" content="Corona d'Ombra: strategico dinastico, intrigo di corte, gestione harem, mappa del mondo e graphic novel interattiva." />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><polygon points='4,24 8,10 13,18 16,6 19,18 24,10 28,24' fill='%23d4af37' stroke='%23050407' stroke-width='2'/></svg>" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;900&family=Crimson+Pro:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div id="app" class="app-shell">
+    <!-- TOP BAR: CHAPTER HEADER & LEVERS -->
+    <header class="top-hud">
+      <div class="hud-brand">
+        <div class="brand-seal" id="sovereign-mini-portrait" title="Personalizza Sovrano"></div>
+        <div class="brand-meta">
+          <div class="brand-title-row">
+            <h1 class="brand-title">CORONA D'OMBRA</h1>
+            <span class="chapter-badge" id="hud-phase-badge">REGGENZA</span>
+          </div>
+          <div class="brand-subrow">
+            <span id="hud-sovereign-title">Imperatore Giuliano</span>
+            <span class="sep">•</span>
+            <span id="hud-age">14 Anni</span>
+            <span class="sep">•</span>
+            <span id="hud-date">Anno I — Primavera</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hud-levers" id="hud-levers">
+        <div class="lever-pill" data-stat="tesoro" title="Tesoro Imperiale (Monete d'Oro)">
+          <span class="lever-label">Tesoro</span>
+          <span class="lever-val" id="stat-tesoro">450</span>
+        </div>
+        <div class="lever-pill" data-stat="consenso" title="Consenso del Popolo e della Corte (0-100)">
+          <span class="lever-label">Consenso</span>
+          <span class="lever-val" id="stat-consenso">52</span>
+          <div class="lever-bar"><div class="lever-fill fill-emerald" id="bar-consenso" style="width:52%"></div></div>
+        </div>
+        <div class="lever-pill" data-stat="timore" title="Timore e Soggezione (0-100)">
+          <span class="lever-label">Timore</span>
+          <span class="lever-val" id="stat-timore">28</span>
+          <div class="lever-bar"><div class="lever-fill fill-crimson" id="bar-timore" style="width:28%"></div></div>
+        </div>
+        <div class="lever-pill" data-stat="stabilita" title="Stabilità dell'Impero (0-100)">
+          <span class="lever-label">Stabilità</span>
+          <span class="lever-val" id="stat-stabilita">60</span>
+          <div class="lever-bar"><div class="lever-fill fill-gold" id="bar-stabilita" style="width:60%"></div></div>
+        </div>
+        <div class="lever-pill" data-stat="esercito" title="Forza Militare (Legioni)">
+          <span class="lever-label">Esercito</span>
+          <span class="lever-val" id="stat-esercito">120</span>
+        </div>
+      </div>
+
+      <div class="hud-actions">
+        <button class="btn btn-secondary btn-sm" id="btn-sovereign-custom" title="Personalizza Sovrano & Guardaroba">Sovrano</button>
+        <button class="btn btn-secondary btn-sm" id="btn-save-modal" title="Salva, Carica o Esporta JSON">Archivio</button>
+        <button class="btn btn-secondary btn-sm" id="btn-toggle-log" title="Registro Cronologico">Cronaca <span class="badge-count" id="log-count">0</span></button>
+        <button class="btn btn-primary" id="btn-next-season">Avanza Stagione ▶</button>
+      </div>
+    </header>
+
+    <!-- 5 MAIN VIEWS NAVIGATION -->
+    <nav class="main-nav" aria-label="Viste principali">
+      <button class="nav-tab active" data-view="mappa">
+        <span class="tab-num">I</span>
+        <span class="tab-label">Mappa del Mondo</span>
+      </button>
+      <button class="nav-tab" data-view="capitale">
+        <span class="tab-num">II</span>
+        <span class="tab-label">Capitale &amp; Opere</span>
+      </button>
+      <button class="nav-tab" data-view="corte">
+        <span class="tab-num">III</span>
+        <span class="tab-label">Corte, Spie &amp; Tribunale</span>
+      </button>
+      <button class="nav-tab" data-view="harem">
+        <span class="tab-num">IV</span>
+        <span class="tab-label">Harem &amp; Planimetria</span>
+      </button>
+      <button class="nav-tab" data-view="personaggi">
+        <span class="tab-num">V</span>
+        <span class="tab-label">Personaggi &amp; Incontri POV</span>
+      </button>
+    </nav>
+
+    <!-- MAIN WORKSPACE -->
+    <main class="workspace">
+      <section class="view-container" id="view-container">
+        <!-- Rendered dynamically by ui.js -->
+      </section>
+
+      <!-- CHRONICLE / LOG DRAWER -->
+      <aside class="chronicle-drawer" id="chronicle-drawer">
+        <div class="comic-panel-header">
+          <span>REGISTRO CRONOLOGICO</span>
+          <button class="btn-icon" id="btn-close-log" aria-label="Chiudi registro">✕</button>
+        </div>
+        <div class="chronicle-filters">
+          <button class="chip active" data-filter="all">Tutto</button>
+          <button class="chip" data-filter="politica">Politica</button>
+          <button class="chip" data-filter="intrigo">Intrigo</button>
+          <button class="chip" data-filter="harem">Harem</button>
+          <button class="chip" data-filter="guerra">Guerra</button>
+        </div>
+        <div class="chronicle-list" id="chronicle-list"></div>
+      </aside>
+    </main>
+  </div>
+
+  <!-- MODAL OVERLAY (Events, Regency, Coronation, Succession, Sovereign Customizer, Save/Load) -->
+  <div class="modal-backdrop hidden" id="modal-backdrop" role="dialog" aria-modal="true">
+    <div class="modal-panel comic-panel" id="modal-panel">
+      <!-- Dynamic modal content -->
+    </div>
+  </div>
+
+  <!-- TOAST NOTIFICATIONS -->
+  <div class="toast-stack" id="toast-stack"></div>
+
+  <!-- SCRIPTS (Classic defer for 100% file:// and GitHub Pages compatibility) -->
+  <script defer src="js/data.js"></script>
+  <script defer src="js/assets.js"></script>
+  <script defer src="js/state.js"></script>
+  <script defer src="js/engine.js"></script>
+  <script defer src="js/ui.js"></script>
+  <script defer src="js/app.js"></script>
+</body>
+</html>

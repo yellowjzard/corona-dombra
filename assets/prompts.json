@@ -1,0 +1,59 @@
+{
+  "baseStyle": "Realistic dark oil painting and cinematic historical photography style, adult graphic novel aesthetic, dramatic chiaroscuro lighting, deep shadows, rich natural skin texture with subtle pores and imperfections, tactile fabrics, worn metal and leather, moody palace atmosphere, sharp focus on face and attire, no cartoon, no plastic 3D render, no modern elements, no text or watermarks.",
+  "portraits": {
+    "sovereign_young_regency": {
+      "file": "assets/portraits/sovereign_young_regency.png",
+      "prompt": "Portrait of a 14-year-old heir to the throne in a dimly lit imperial chamber, intense guarded gaze, slender build, wearing an ornate dark velvet and gold-trimmed regency tunic, candlelit shadows from the side, [BASE]"
+    },
+    "sovereign_crowned": {
+      "file": "assets/portraits/sovereign_crowned.png",
+      "prompt": "Authoritative portrait of a charismatic sovereign in his mid-20s, piercing calm eyes, wearing a heavy dark brocade imperial coat, dark iron-and-gold crown, subtle scar on jawline, dramatic warm key light against dark stone wall, [BASE]"
+    },
+    "sovereign_elder": {
+      "file": "assets/portraits/sovereign_elder.png",
+      "prompt": "Realistic portrait of an aging ruler in his late 50s, silver-streaked hair, weathered features, deep-set calculating eyes, wearing a dark fur-lined mantle and tarnished crown, heavy low-key lighting, [BASE]"
+    },
+    "empress_consort": {
+      "file": "assets/portraits/empress_consort.png",
+      "prompt": "Realistic three-quarter portrait of a poised noble empress in her mid-20s, regal posture, composed yet unreadable expression, wearing deep crimson silk and intricate gold embroidery with a delicate diadem, warm directional lighting in a grand hall, [BASE]"
+    },
+    "courtesan_high": {
+      "file": "assets/portraits/courtesan_high.png",
+      "prompt": "Realistic portrait of a captivating courtisan in her early 20s, knowing half-smile, dark expressive eyes, wearing an emerald and midnight-black velvet gown with fine jewelry, soft amber candlelight and deep shadows, [BASE]"
+    },
+    "courtesan_spy": {
+      "file": "assets/portraits/courtesan_spy.png",
+      "prompt": "Realistic portrait of an enigmatic courtesan in her mid-20s, sharp observant gaze, wearing layered dark bronze and plum silk attire with subtle metallic ornaments, moody warm-and-shadow contrast, [BASE]"
+    },
+    "minister_corrupt": {
+      "file": "assets/portraits/minister_corrupt.png",
+      "prompt": "Realistic portrait of a sharp-featured high minister in his mid-40s, thin-lipped expression, dark wool and brocade robes, signet rings, dim candlelit study with blurred ledger shelves, [BASE]"
+    },
+    "general_legions": {
+      "file": "assets/portraits/general_legions.png",
+      "prompt": "Realistic portrait of a battle-hardened general in his 40s, short cropped hair, weathered skin, wearing battered dark steel plate armor over a crimson gambeson, dramatic side lighting, [BASE]"
+    },
+    "maid_informant": {
+      "file": "assets/portraits/maid_informant.png",
+      "prompt": "Realistic candid portrait of a young palace maid in her late teens, alert nervous eyes, wearing a simple coarse linen dress and apron with a small key ring, dim corridor lighting, [BASE]"
+    },
+    "palace_guard": {
+      "file": "assets/portraits/palace_guard.png",
+      "prompt": "Realistic portrait of a burly palace sentinel in his 30s, stern stoic expression, dark leather and chainmail guard uniform, torchlit stone archway in background, [BASE]"
+    }
+  },
+  "pov": {
+    "power_set": {
+      "file": "assets/pov/pov_power.png",
+      "prompt": "Full-length POV view in a throne room or grand hall, figure standing tall in heavy black-and-gold ceremonial regalia, broad shoulders, commanding presence, dramatic shaft of light cutting through dark air, [BASE]"
+    },
+    "seduction_set": {
+      "file": "assets/pov/pov_seduction.png",
+      "prompt": "Intimate POV scene in a candlelit alcove, figure wearing sheer dark silk, deep burgundy or midnight lace-trimmed attire, warm seductive gaze, soft golden candlelight and rich shadows, [BASE]"
+    },
+    "discomfort_set": {
+      "file": "assets/pov/pov_discomfort.png",
+      "prompt": "POV view of a noble or court figure forced into an ill-fitting, plain coarse servant tunic or austere penitent robe with heavy iron wrist manacles, lowered or tense gaze, exposed posture in a cold stone room, harsh unflattering light, [BASE]"
+    }
+  }
+}

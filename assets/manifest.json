@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "description": "Manifest degli asset visivi per Corona d'Ombra. Se un file non è presente o non caricabile, il motore usa automaticamente il renderer procedurale ad olio/graphic-novel.",
+  "portraits": {
+    "madre_livia": {
+      "default": "assets/portraits/madre_livia.png"
+    },
+    "tutrice_valeria": {
+      "default": "assets/portraits/tutrice_valeria.png"
+    },
+    "imperatrice_elena": {
+      "default": "assets/portraits/imperatrice_elena.png"
+    },
+    "cortigiana_selene": {
+      "default": "assets/portraits/cortigiana_selene.png"
+    }
+  },
+  "scenes": {
+    "camera": "assets/scenes/camera.png",
+    "alcova": "assets/scenes/alcova.png",
+    "giardini": "assets/scenes/giardini.png",
+    "terme": "assets/scenes/terme.png",
+    "citta": "assets/scenes/citta.png",
+    "consiglio": "assets/scenes/consiglio.png",
+    "segrete": "assets/scenes/segrete.png"
+  }
+}
